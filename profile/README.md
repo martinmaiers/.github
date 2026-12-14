@@ -58,6 +58,22 @@ Contributions may include:
 
 Please use the relevant repository's GitHub issues and pull requests to participate in development.
 
+## Open science and reproducibility
+
+SIP is committed to open science and scientific reproducibility. In short: SIP-developed infrastructure should be openly licensed, and SIP-curated scientific data should be as open as possible while original data owners keep control of their licensing.
+
+SIP has a **proposed** [Open Science and Licensing Policy](https://github.com/societyforimmunepolymorphism/.github/blob/main/policies/LICENSING.md) (version 1.0-draft). **It is a draft awaiting SIP Board approval and is not yet in force.**
+
+## Policies and shared guidance
+
+The [`.github` repository](https://github.com/societyforimmunepolymorphism/.github) holds this profile, the shared contribution guide and SIP's policy documents. Policy status is tracked in the [policy index](https://github.com/societyforimmunepolymorphism/.github/blob/main/policies/README.md).
+
+| Document | Status |
+|---|---|
+| [Open Science and Licensing Policy](https://github.com/societyforimmunepolymorphism/.github/blob/main/policies/LICENSING.md) | Proposed for Board approval (1.0-draft) |
+| [Contributing guide](https://github.com/societyforimmunepolymorphism/.github/blob/main/CONTRIBUTING.md) | Proposed shared guidance |
+| [Proposed governance roadmap](https://github.com/societyforimmunepolymorphism/.github/blob/main/policies/ROADMAP.md) | Proposal. Data curation, software governance and security policies are not yet drafted |
+
 ## Scientific data publication
 
 SIP maintains a [Zenodo Community](https://zenodo.org/communities/sip) for the permanent archival and discovery of scientific datasets, software, standards and other research outputs.
