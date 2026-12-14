@@ -6,16 +6,16 @@ This directory holds proposed policies of the Society for Immune Polymorphism (S
 
 ## Register
 
-| Document | Version | Status | Approval authority | Approved | Tracking |
-|---|---|---|---|---|---|
-| [LICENSING.md](LICENSING.md) Open Science and Licensing Policy | 1.0-draft | **Proposed for SIP Board approval** | SIP Board of Directors | not approved | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
-| [IMPLEMENTATION.md](IMPLEMENTATION.md) HFX ecosystem licensing implementation requirements | 1.0-draft | Supporting document for LICENSING.md | n/a | not approved | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
-| [ASSESSMENT.md](ASSESSMENT.md) Current repository licensing assessment | 2026-12-14 snapshot | Factual record, not a policy | n/a | n/a | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
-| [DATA_CURATION.md](DATA_CURATION.md) Scientific data curation and acceptance | none | **Not drafted.** Placeholder | SIP Board of Directors | no | [`.github#5`](https://github.com/societyforimmunepolymorphism/.github/issues/5) |
-| [GOVERNANCE.md](GOVERNANCE.md) Software project governance and maintainership | none | **Not drafted.** Placeholder | SIP Board of Directors | no | [`.github#6`](https://github.com/societyforimmunepolymorphism/.github/issues/6) |
-| [SECURITY.md](SECURITY.md) Security and vulnerability disclosure | none | **Not drafted.** Placeholder | SIP Board of Directors | no | see [ROADMAP.md](ROADMAP.md) |
-| [BOARD_SUMMARY.md](BOARD_SUMMARY.md) Summary for the SIP Board | 1.0-draft | Briefing for LICENSING.md | n/a | n/a | [`.github#3`](https://github.com/societyforimmunepolymorphism/.github/issues/3) |
-| [ROADMAP.md](ROADMAP.md) Proposed governance roadmap | 1.0-draft | Proposal for Board consideration | SIP Board of Directors | no | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
+| Document | Version | Status | Owner | Approval authority | Approved | Tracking |
+|---|---|---|---|---|---|---|
+| [LICENSING.md](LICENSING.md) Open Science and Licensing Policy | 1.0-draft | **Proposed for SIP Board approval** | SIP web committee chair (LICENSING only) | SIP Board of Directors | not approved | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
+| [IMPLEMENTATION.md](IMPLEMENTATION.md) HFX ecosystem licensing implementation requirements | 1.0-draft | Supporting document for LICENSING.md | n/a | n/a | not approved | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
+| [ASSESSMENT.md](ASSESSMENT.md) Current repository licensing assessment | 2026-12-14 snapshot | Factual record, not a policy | n/a | n/a | n/a | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
+| [DATA_CURATION.md](DATA_CURATION.md) Scientific data curation and acceptance | none | **Not drafted.** Placeholder | not assigned | SIP Board of Directors | no | [`.github#5`](https://github.com/societyforimmunepolymorphism/.github/issues/5) |
+| [GOVERNANCE.md](GOVERNANCE.md) Software project governance and maintainership | none | **Not drafted.** Placeholder | not assigned | SIP Board of Directors | no | [`.github#6`](https://github.com/societyforimmunepolymorphism/.github/issues/6) |
+| [SECURITY.md](SECURITY.md) Security and vulnerability disclosure | none | **Not drafted.** Placeholder | not assigned | SIP Board of Directors | no | see [ROADMAP.md](ROADMAP.md) |
+| [BOARD_SUMMARY.md](BOARD_SUMMARY.md) Summary for the SIP Board | 1.0-draft | Briefing for LICENSING.md | n/a | n/a | n/a | [`.github#3`](https://github.com/societyforimmunepolymorphism/.github/issues/3) |
+| [ROADMAP.md](ROADMAP.md) Proposed governance roadmap | 1.0-draft | Proposal for Board consideration | not assigned | SIP Board of Directors | no | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
 
 Placeholders contain no rules. They exist so that links in the proposed structure resolve and so that each future policy has a home and an issue.
 

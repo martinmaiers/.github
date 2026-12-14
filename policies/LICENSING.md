@@ -5,11 +5,14 @@
 | Version | 1.0-draft |
 | Status | **Proposed for SIP Board approval. Not approved. Not in force.** |
 | Scope | SIP-developed and SIP-curated scientific resources |
-| Approval authority | SIP Board of Directors |
+| Owner | SIP web committee chair (confirmed by the project lead) |
+| Approval authority | SIP Board of Directors (see note below) |
 | Approval date | none |
 | Last review | none |
 | Next review | 12 months after approval (see section 12) |
 | Implementation tracking | [`.github#2`](https://github.com/societyforimmunepolymorphism/.github/issues/2) |
+
+Note on approval: an earlier draft recorded Martin Maiers as approval authority, subject to ratification by SIP leadership. This draft keeps the requested route, approval by the SIP Board of Directors. Directions from the project lead (sections 14 and 15) are recorded as directions. They are not Board approvals.
 
 This document is a recommendation for the Board. Until the Board approves it, no one is bound by it, and nothing in it changes the license of any existing resource.
 
@@ -234,6 +237,7 @@ Both records match the description of the releases as CC BY-NC-ND 4.0.
 
 **Rules.**
 
+- Adapted HFX archives built from these datasets (for example trimmed or locus-reduced) carry the same license, CC-BY-NC-ND-4.0. Martin Maiers approved this on 2026-12-14. Whether NoDerivatives permits such adapted forms is a legal question this draft does not decide, and counsel review is still recommended. The HFX archive, Zenodo record and PHYCUS entry for a dataset must all show the same license identifier.
 - The untrimmed nine-locus frequency publication keeps its institutionally authorized license unless the rights holder explicitly approves a change.
 - SIP does not relicense, modify or republish existing datasets.
 - Under section 5.3, SIP materials describe these datasets as publicly available under CC BY-NC-ND 4.0, not as unrestricted open data.
@@ -254,7 +258,7 @@ These need institutional or legal review. This draft makes no determination.
 
 | # | Question | Tracking |
 |---|---|---|
-| 1 | Which license applies to the canonical PHYCUS software? The repository has no `LICENSE` file and its files disagree (see [ASSESSMENT.md](ASSESSMENT.md)). | [`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12) |
+| 1 | PHYCUS software license. Direction received: Apache-2.0, confirmed by the creator of the canonical repository, who says the license file was left out by mistake. No separate institutional or counsel review is recorded. The `LICENSE` file is still missing and `pyproject.toml` still says `LGPL-3.0-only` (see [ASSESSMENT.md](ASSESSMENT.md)). | [`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12) |
 | 2 | Which legal entity holds copyright in SIP-authored work, and who signs off for the Board? | Board approval, [`.github#3`](https://github.com/societyforimmunepolymorphism/.github/issues/3) |
 | 3 | Is DCO sufficient, or does any SIP project need a CLA? | [`.github#4`](https://github.com/societyforimmunepolymorphism/.github/issues/4) |
 | 4 | Would the rights holder of the existing reference datasets consider a less restrictive license for future releases (section 14)? | Board discussion |

@@ -28,7 +28,9 @@ The earlier assessment held for HFX, HFX-tools and HFX-submit. For PHYCUS it was
 - Without a license file, users have no clear grant of rights. A declaration in package metadata or README is not a substitute for the license text, and the two declarations disagree.
 - The canonical upstream is owned outside SIP. SIP cannot decide this alone.
 
-**Recommended next step:** The upstream owner confirms the intended license. Then the canonical repository adds the matching `LICENSE` file and aligns `pyproject.toml` and README. Tracked in [`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12). Until then, SIP materials should say "no license file; license under review" and not claim Apache-2.0 for PHYCUS.
+**Direction received (2026-12-14):** the creator of the canonical repository says PHYCUS is Apache-2.0 and the license file was omitted by mistake. This is a direction from the project lead, not a recorded decision of SIP or of the upstream organization, and no separate institutional review is recorded. The files in the repositories have not changed.
+
+**Recommended next step:** The upstream owner records the Apache-2.0 decision. Then the canonical repository adds an Apache-2.0 `LICENSE` file and aligns `pyproject.toml` and README. Tracked in [`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12). Until the file exists, SIP materials should say that PHYCUS is intended to be Apache-2.0 and the license file is pending.
 
 PHYCUS depends on `hfx-tools` (Apache-2.0). The dependency does not constrain PHYCUS to Apache-2.0, and this assessment does not draw conclusions about compatibility.
 

@@ -23,8 +23,8 @@ SIP-developed infrastructure should be openly licensed. SIP-curated scientific d
 | Finding | Detail |
 |---|---|
 | HFX, HFX-tools, HFX-submit | Apache-2.0 confirmed (LICENSE file, GitHub, package metadata) |
-| PHYCUS | **No LICENSE file.** `pyproject.toml` says LGPL-3.0-only. README says Apache-2.0. The canonical upstream is outside SIP, so the upstream owner must answer ([`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12)) |
-| Existing reference datasets on Zenodo | Both records show CC BY-NC-ND 4.0. They stay as they are. The policy only suggests a future conversation with the rights holder |
+| PHYCUS | **No LICENSE file.** `pyproject.toml` says LGPL-3.0-only. README says Apache-2.0. Apache-2.0 is the confirmed intent (the canonical repository creator says the file was left out by mistake). The file and metadata still need fixing in the canonical repository, which is outside SIP ([`phycus#12`](https://github.com/societyforimmunepolymorphism/phycus/issues/12)) |
+| Existing reference datasets on Zenodo | Both records show CC BY-NC-ND 4.0. They stay as they are. Adapted HFX archives carry the same license (approved 2026-12-14). The policy only suggests a future conversation with the rights holder |
 | HFX schema | Has a small optional `license` object. It has no license link, no metadata-license field, no attribution field and no access-conditions field ([`hfx#12`](https://github.com/societyforimmunepolymorphism/hfx/issues/12)) |
 | Existing governance material | None. No contributing guide, code of conduct or security policy in the four repositories |
 
@@ -35,7 +35,7 @@ It relicenses nothing, changes no other repository, and does not adopt a code of
 ## Decisions requested
 
 1. Approve, amend or reject the licensing policy.
-2. Name the policy owner role and how approval is recorded.
+2. Ratify the policy owner (SIP web committee chair) and how approval is recorded.
 3. Confirm DCO as the contributor certification.
 4. Decide whether SIP counsel should review the policy and the PHYCUS licensing question.
 5. Indicate which roadmap policies to pursue first ([ROADMAP.md](ROADMAP.md)).
