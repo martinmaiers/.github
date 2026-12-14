@@ -29,7 +29,7 @@ Rules:
 
 | Policy | Version | Status | Owner | Approval authority | Approved | Last review | Next review | Implementation issues |
 |---|---|---|---|---|---|---|---|---|
-| [Open Science and Licensing](open-science-and-licensing.md) | 0.1.0 | Proposed | SIP web committee chair (confirmed) | SIP leadership (to confirm) | not approved | not reviewed | not scheduled | see policy section 9 |
+| [Open Science and Licensing](open-science-and-licensing.md) | 0.1.0 | Proposed | SIP web committee chair (confirmed) | Martin Maiers (SIP leadership to ratify) | not approved | not reviewed | not scheduled | see policy section 9 |
 
 Policies planned but not yet drafted are listed in
 [docs/governance-roadmap.md](../docs/governance-roadmap.md).

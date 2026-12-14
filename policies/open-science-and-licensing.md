@@ -5,7 +5,7 @@
 | Version | 0.1.0 |
 | Status | **Proposed. Not approved. Not in force.** |
 | Owner | SIP web committee chair (confirmed by the project lead) |
-| Approval authority | SIP leadership (to confirm) |
+| Approval authority | Martin Maiers (named by himself; SIP leadership to ratify) |
 | Approval date | none |
 | Last review | none |
 | Next review | proposed: 12 months after approval |
@@ -93,11 +93,13 @@ A mismatch is a defect. Open an issue in the repository that owns the wrong reco
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | Who is the policy owner and approval authority? | Owner confirmed as the SIP web committee chair. The approval authority is still to confirm. |
+| 1 | Who is the policy owner and approval authority? | Owner confirmed as the SIP web committee chair. Martin Maiers states he is the approval authority. |
 | 2 | Which license does PHYCUS code carry? | Apache-2.0, as the other repositories. Confirmed by the person who created the canonical `nmdp-bioinformatics/phycus` repository, who says the license was left out by mistake. No separate NMDP counsel review is recorded. |
 | 3 | Which license does the NMDP US frequency data carry? | Direction received: CC-BY-NC-ND-4.0, to match the publication. See the note below. |
 | 4 | DCO sign-off or CLA? | DCO. It adds less overhead for contributors. |
 | 5 | Which legal entity holds copyright for SIP-authored work? | Ask SIP counsel. |
+
+Adapted HFX archives built from the NMDP US data (trimmed or locus-reduced) carry the same CC-BY-NC-ND-4.0 license. Martin Maiers approved this as the NMDP data owner's representative on this date; the legal question below remains.
 
 Directions marked "received" come from the project lead. They are not
 approvals by SIP leadership.
