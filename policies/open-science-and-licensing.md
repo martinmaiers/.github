@@ -99,7 +99,7 @@ A mismatch is a defect. Open an issue in the repository that owns the wrong reco
 | 4 | DCO sign-off or CLA? | DCO. It adds less overhead for contributors. |
 | 5 | Which legal entity holds copyright for SIP-authored work? | Ask SIP counsel. |
 
-Adapted HFX archives built from the NMDP US data (trimmed or locus-reduced) carry the same CC-BY-NC-ND-4.0 license. Martin Maiers approved this as the NMDP data owner's representative on this date; the legal question below remains.
+Adapted HFX archives built from the NMDP US data (trimmed or locus-reduced) carry the same CC-BY-NC-ND-4.0 license. Martin Maiers approved this on 2026-12-14. The legal question below remains.
 
 Directions marked "received" come from the project lead. They are not
 approvals by SIP leadership.
