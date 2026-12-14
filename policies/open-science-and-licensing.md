@@ -4,7 +4,7 @@
 |---|---|
 | Version | 0.1.0 |
 | Status | **Proposed. Not approved. Not in force.** |
-| Owner | TBD (SIP leadership to assign) |
+| Owner | SIP web committee chair (proposed by the project lead) |
 | Approval authority | SIP leadership (to confirm) |
 | Approval date | none |
 | Last review | none |
@@ -93,13 +93,26 @@ A mismatch is a defect. Open an issue in the repository that owns the wrong reco
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | Who is the policy owner and approval authority? | Name a role, not a person. |
-| 2 | Does the NMDP agreement allow the PHYCUS code to carry an open license, and which one? | Ask NMDP counsel. Do not assume. |
-| 3 | May NMDP frequency data be released under CC-BY-4.0 or CC0-1.0? | The NMDP data owner decides. Record the answer in the Zenodo record. |
+| 1 | Who is the policy owner and approval authority? | Direction received: owner is the SIP web committee chair. The approval authority is still to confirm. |
+| 2 | Which license does PHYCUS code carry? | Direction received: Apache-2.0, as the other repositories. Confirm that NMDP, owner of the canonical `nmdp-bioinformatics/phycus`, agrees. |
+| 3 | Which license does the NMDP US frequency data carry? | Direction received: CC-BY-NC-ND-4.0, to match the publication. See the note below. |
 | 4 | DCO sign-off or CLA? | DCO. It adds less overhead for contributors. |
 | 5 | Which legal entity holds copyright for SIP-authored work? | Ask SIP counsel. |
 
-These need institutional or legal review. This draft makes no determination.
+Directions marked "received" come from the project lead. They are not
+approvals by SIP leadership.
+
+**Note on question 3.** CC-BY-NC-ND-4.0 is outside the encouraged licenses in
+section 3. Section 3 allows it as a contributor-selected license. Two points
+need review by NMDP or SIP counsel, and this draft makes no determination:
+
+- NoDerivatives may limit adapted forms, such as trimmed or locus-reduced HFX
+  archives built from the data.
+- NonCommercial limits reuse. The catalog and Zenodo record must show the
+  license clearly, so users see it before they download.
+
+The HFX archives, Zenodo record and PHYCUS entry for this dataset must all
+carry the same license identifier.
 
 ## 9. Implementation requirements (draft)
 
@@ -111,7 +124,7 @@ sits on the [project board](https://github.com/orgs/societyforimmunepolymorphism
 | `hfx` | License field in the HFX metadata schema holds an SPDX identifier. Document it. |
 | `hfx-tools` | Preserve source licenses. Carry the license into HFX output and Zenodo metadata. Add a validator check for matching licenses. |
 | `hfx-submit` | The license and rights confirmation are a human step in the submission wizard, with an audit event. |
-| `phycus` | Add a `LICENSE` file once question 2 is answered. Show license and attribution in the catalog. |
+| `phycus` | Add an Apache-2.0 `LICENSE` file once NMDP confirms (question 2). Show license and attribution in the catalog. |
 | `.github` | Add a shared `CONTRIBUTING.md` that states the contribution rule above. |
 
 ## 10. Review

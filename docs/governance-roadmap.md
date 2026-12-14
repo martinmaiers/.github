@@ -42,6 +42,6 @@ Goal: G7, Scientific Adoption and Sustainability, on the
 
 ## Decisions needed from people
 
-1. Name the policy owner and approval authority.
-2. Answer the NMDP questions in the licensing policy (section 8).
+1. Confirm the approval authority. The owner is proposed as the SIP web committee chair.
+2. Confirm with NMDP: Apache-2.0 for PHYCUS code, and CC-BY-NC-ND-4.0 for the NMDP data, including the NoDerivatives question.
 3. Confirm DCO or CLA.
