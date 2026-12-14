@@ -42,6 +42,6 @@ Goal: G7, Scientific Adoption and Sustainability, on the
 
 ## Decisions needed from people
 
-1. Confirm the approval authority. The owner is proposed as the SIP web committee chair.
-2. Confirm with NMDP: Apache-2.0 for PHYCUS code, and CC-BY-NC-ND-4.0 for the NMDP data, including the NoDerivatives question.
+1. Confirm the approval authority. The owner is the SIP web committee chair.
+2. Confirm with NMDP: CC-BY-NC-ND-4.0 for the NMDP data, including the NoDerivatives question. Apache-2.0 for PHYCUS code is confirmed by the repository creator.
 3. Confirm DCO or CLA.

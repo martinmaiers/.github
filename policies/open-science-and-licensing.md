@@ -4,7 +4,7 @@
 |---|---|
 | Version | 0.1.0 |
 | Status | **Proposed. Not approved. Not in force.** |
-| Owner | SIP web committee chair (proposed by the project lead) |
+| Owner | SIP web committee chair (confirmed by the project lead) |
 | Approval authority | SIP leadership (to confirm) |
 | Approval date | none |
 | Last review | none |
@@ -93,8 +93,8 @@ A mismatch is a defect. Open an issue in the repository that owns the wrong reco
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | Who is the policy owner and approval authority? | Direction received: owner is the SIP web committee chair. The approval authority is still to confirm. |
-| 2 | Which license does PHYCUS code carry? | Direction received: Apache-2.0, as the other repositories. Confirm that NMDP, owner of the canonical `nmdp-bioinformatics/phycus`, agrees. |
+| 1 | Who is the policy owner and approval authority? | Owner confirmed as the SIP web committee chair. The approval authority is still to confirm. |
+| 2 | Which license does PHYCUS code carry? | Apache-2.0, as the other repositories. Confirmed by the person who created the canonical `nmdp-bioinformatics/phycus` repository, who says the license was left out by mistake. No separate NMDP counsel review is recorded. |
 | 3 | Which license does the NMDP US frequency data carry? | Direction received: CC-BY-NC-ND-4.0, to match the publication. See the note below. |
 | 4 | DCO sign-off or CLA? | DCO. It adds less overhead for contributors. |
 | 5 | Which legal entity holds copyright for SIP-authored work? | Ask SIP counsel. |
@@ -124,7 +124,7 @@ sits on the [project board](https://github.com/orgs/societyforimmunepolymorphism
 | `hfx` | License field in the HFX metadata schema holds an SPDX identifier. Document it. |
 | `hfx-tools` | Preserve source licenses. Carry the license into HFX output and Zenodo metadata. Add a validator check for matching licenses. |
 | `hfx-submit` | The license and rights confirmation are a human step in the submission wizard, with an audit event. |
-| `phycus` | Add an Apache-2.0 `LICENSE` file once NMDP confirms (question 2). Show license and attribution in the catalog. |
+| `phycus` | Add an Apache-2.0 `LICENSE` file (question 2 is confirmed). Show license and attribution in the catalog. |
 | `.github` | Add a shared `CONTRIBUTING.md` that states the contribution rule above. |
 
 ## 10. Review
