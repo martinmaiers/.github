@@ -198,7 +198,7 @@ main { padding-top: 1.5rem; padding-bottom: 3rem; min-height: 60vh; }
 .btn.danger, button.danger, .button.danger {
   background: var(--sip-danger-bg); border-color: var(--sip-danger-bg); color: var(--sip-danger-ink);
 }
-.btn.small { min-height: 0; padding: .2rem .7rem; font-size: .82rem; }
+.btn.small, button.small, .button.small { min-height: 0; padding: .2rem .7rem; font-size: .82rem; }
 .btn:hover, .button:hover, button:hover { filter: brightness(1.12); }
 .btn[disabled], button[disabled] { opacity: .6; cursor: not-allowed; }
 .linklike {
