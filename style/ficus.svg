@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Ficus">
+  <title>Ficus</title>
+  <style>
+    .stem { stroke: #5a3e1b; }
+    .leaf { fill: #008200; }
+    .leaf2 { fill: #2fa52f; }
+    @media (prefers-color-scheme: dark) { .stem { stroke: #c9a46e; } .leaf { fill: #4fd14f; } .leaf2 { fill: #7ffa4d; } }
+  </style>
+  <path class="stem" d="M8 13V6" stroke-width="1.2" fill="none"/>
+  <ellipse class="leaf" cx="5.2" cy="6.2" rx="2.6" ry="1.6" transform="rotate(-35 5.2 6.2)"/>
+  <ellipse class="leaf2" cx="10.8" cy="5.6" rx="2.6" ry="1.6" transform="rotate(35 10.8 5.6)"/>
+  <ellipse class="leaf" cx="8" cy="3.2" rx="1.6" ry="2.4"/>
+  <path d="M4.8 11.5h6.4l-.9 3.5H5.7z" fill="#ff922a"/>
+</svg>
