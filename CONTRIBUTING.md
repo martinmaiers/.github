@@ -48,16 +48,26 @@ The [HFX Ecosystem project](https://github.com/orgs/societyforimmunepolymorphism
 Proposed in the [licensing policy](policies/LICENSING.md):
 
 - You keep the copyright in your contribution. SIP does not ask for copyright assignment.
-- You confirm you have the right to submit your contribution under the repository's license. SIP proposes the [Developer Certificate of Origin](https://developercertificate.org/): add `Signed-off-by: Your Name <email>` to each commit with `git commit -s`. Sign-off enforcement is not yet in place and is tracked in [`.github#4`](https://github.com/societyforimmunepolymorphism/.github/issues/4).
+- You confirm you have the right to submit your contribution under the repository's license. SIP proposes the [Developer Certificate of Origin](DCO.md) (DCO 1.1). Sign off every commit with `git commit -s`, which adds `Signed-off-by: Your Name <email>`. See [section 6.1](#61-signing-off-commits).
 - Keep the license and notices of any third-party code or data you include. Do not add material whose license you cannot confirm.
 - For datasets, identify the license, any access restrictions, attribution and provenance. The data owner chooses the license. SIP will not change it for you.
 - Do not describe a dataset with NonCommercial or NoDerivatives terms as unrestricted open data.
+
+### 6.1 Signing off commits
+
+Proposed procedure, tracked in [`.github#4`](https://github.com/societyforimmunepolymorphism/.github/issues/4). The full text and rules are in [DCO.md](DCO.md).
+
+- Add the sign-off when you commit: `git commit -s -m "message"`.
+- Forgot? For the latest commit run `git commit --amend -s --no-edit`. For every commit on your branch run `git rebase --signoff <base-branch>`, then `git push --force-with-lease` to your own fork. Never rewrite shared history.
+- Use your real name and an email address you control.
+- **AI-assisted commits:** the accountable human signs off, after reading the change. An AI tool is not a certifying party and must not be named as the signer. Mention the tool in the pull request.
+- SIP repositories can opt in to an automated check with the reusable workflow `.github/workflows/dco.yml`. It is not enabled in any repository yet. Where it is enabled, a pull request with an unsigned commit fails the check.
 
 ## 7. Responsible use of AI coding agents
 
 AI tools are welcome. This is a proposed practice. A fuller policy is on the [roadmap](policies/ROADMAP.md).
 
-- A named human is responsible for every pull request, including AI-assisted ones.
+- A named human is responsible for every pull request, including AI-assisted ones. That human signs off the commits (see [6.1](#61-signing-off-commits)).
 - Say in the pull request that AI tools helped, and which.
 - Read the diff and run the tests yourself before asking for review. Generated code gets the same review as other code.
 - Do not submit generated code you know or suspect copies material under an incompatible license.

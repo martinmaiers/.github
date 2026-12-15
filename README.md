@@ -12,6 +12,7 @@ This repository does two things:
 ```text
 .github/
 ├── README.md                 this file
+├── .github/workflows/dco.yml reusable DCO sign-off check (proposed, not enabled anywhere)
 ├── profile/README.md         organization profile
 ├── policies/
 │   ├── README.md             policy index, register, and which files GitHub applies automatically
@@ -20,10 +21,11 @@ This repository does two things:
 │   ├── ASSESSMENT.md         current repository licensing assessment
 │   ├── ROADMAP.md            proposed governance roadmap
 │   ├── BOARD_SUMMARY.md      summary for the SIP Board of Directors
-│   ├── DATA_CURATION.md      placeholder, not drafted
+│   ├── DATA_CURATION.md      proposed draft
 │   ├── GOVERNANCE.md         placeholder, not drafted
 │   └── SECURITY.md           placeholder, not drafted
 ├── CONTRIBUTING.md           shared contribution guide (proposed)
+├── DCO.md                    Developer Certificate of Origin and sign-off procedure (proposed)
 ├── CODE_OF_CONDUCT.md        placeholder, not adopted
 └── .kiro/steering/           guidance for AI agents working in this repository
 ```

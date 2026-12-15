@@ -11,7 +11,7 @@ Nothing here is a binding requirement. Priorities and timing are recommendations
 | # | Proposed policy | Purpose | Proposed priority | Suggested release | Status |
 |---|---|---|---|---|---|
 | 1 | Open Science and Licensing | Make the license of every SIP resource clear and consistent, and protect data owners' control | **High** | R2 | Drafted: [LICENSING.md](LICENSING.md) |
-| 2 | Scientific data curation and acceptance | Define what curators accept, how they review, and how corrections and withdrawals work | **High** | R2 | Placeholder: [DATA_CURATION.md](DATA_CURATION.md), [`.github#5`](https://github.com/societyforimmunepolymorphism/.github/issues/5) |
+| 2 | Scientific data curation and acceptance | Define what curators accept, how they review, and how corrections and withdrawals work | **High** | R2 | Drafted, proposed: [DATA_CURATION.md](DATA_CURATION.md), [`.github#5`](https://github.com/societyforimmunepolymorphism/.github/issues/5) |
 | 3 | Scientific provenance and reproducibility | Standard expectations for recording sources, methods, versions and checksums so results can be reproduced | **High** | R2 | Not started |
 | 4 | Responsible AI-assisted development | Rules for AI tools in code, data and curation: accountability, confidentiality, review, license respect | **High** | R2 | Interim guidance in [CONTRIBUTING.md](../CONTRIBUTING.md) is a proposal only. Not started as a policy |
 | 5 | Security and vulnerability disclosure | A private reporting route and response expectations, before the hosted submission service takes real users | **High** | R2 to R3 | Placeholder: [SECURITY.md](SECURITY.md) |
@@ -23,7 +23,7 @@ Nothing here is a binding requirement. Priorities and timing are recommendations
 Related decision points for the Board:
 
 - Whether to adopt a code of conduct, and which. Placeholder: [`../CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md).
-- Whether DCO sign-off is the contributor certification ([`.github#4`](https://github.com/societyforimmunepolymorphism/.github/issues/4)).
+- Whether DCO sign-off is the contributor certification. Drafted as [DCO.md](../DCO.md), proposed ([`.github#4`](https://github.com/societyforimmunepolymorphism/.github/issues/4)).
 - Naming a policy owner role and the approval record format.
 
 Order rationale: licensing and curation come first because the submission workflow in R2 and R3 must record a license and an acceptance decision. Security and AI rules come before wider outside use. Privacy follows because submissions may grow beyond population-level frequencies. Release, sustainability and infrastructure policies matter most once the hosted service runs.
