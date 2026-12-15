@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIP shared style preview</title>
+<link rel="stylesheet" href="sip.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sip-header">
+  <div class="sip-wrap sip-bar">
+    <a class="sip-brand" href="#">SIP style <small>Society for Immune Polymorphism</small></a>
+    <nav class="sip-nav" aria-label="Main">
+      <ul>
+        <li><a href="#" aria-current="page">My submissions</a></li>
+        <li><a href="#">New submission</a></li>
+        <li><a href="#">Zenodo connection</a></li>
+        <li><a href="#">Curation</a></li>
+      </ul>
+    </nav>
+    <div class="sip-user"><span>Ada Lovelace (curator)</span><a class="btn secondary small" href="#">Sign out</a></div>
+  </div>
+</header>
+<div class="sip-stripe" role="presentation"></div>
+<main id="main" class="sip-wrap" tabindex="-1">
+  <h1>My submissions</h1>
+  <ul class="messages" role="status"><li class="message success">Saved.</li><li class="message warning">One dataset needs fixes.</li></ul>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Title</th><th>State</th><th>License</th><th>Updated</th></tr></thead>
+      <tbody>
+        <tr><td>US AFA 9-locus</td><td><span class="badge ok">Published</span></td><td><span class="badge ok">CC0 1.0</span></td><td>Dec 14</td></tr>
+        <tr><td>Kenya cohort</td><td><span class="badge attn">Needs fixes</span></td><td><span class="badge attn">CC BY-NC-ND 4.0</span></td><td>Dec 13</td></tr>
+        <tr><td>Test draft</td><td><span class="badge info">Draft</span></td><td><span class="badge info">Not chosen</span></td><td>Dec 12</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="actions"><a class="btn" href="#">Start a submission</a> <a class="btn secondary" href="#">Connect Zenodo</a> <button class="danger" type="button">Delete draft</button></p>
+
+  <h2>Cards</h2>
+  <div class="card-grid">
+    <section class="card"><h3>Collection</h3><p class="muted">Rounded cards use a 12px radius and a lavender line.</p><p><a href="#">A link</a></p></section>
+    <section class="card"><h3>Another card</h3><p>Body text on the surface colour.</p></section>
+  </div>
+
+  <h2>Form</h2>
+  <form class="card" onsubmit="return false">
+    <p><label for="t">Title</label><input id="t" type="text" value="US AFA 9-locus"><span class="help">Shown in the catalog.</span></p>
+    <p><label for="s">Reuse</label><select id="s"><option>Open license</option><option>Extra restrictions</option></select></p>
+    <p><label for="d">Description</label><textarea id="d"></textarea></p>
+    <p><label><input type="checkbox" checked> I have the right to share this data</label></p>
+    <ul class="errorlist"><li>Example error message.</li></ul>
+    <p><button type="submit">Save</button> <button type="button" class="secondary">Cancel</button></p>
+  </form>
+</main>
+<footer class="sip-footer">
+  <div class="sip-wrap">
+    <p><svg class="sip-ficus" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="stem" d="M8 13V6" stroke-width="1.2" fill="none"/><ellipse class="leaf" cx="5.2" cy="6.2" rx="2.6" ry="1.6" transform="rotate(-35 5.2 6.2)"/><ellipse class="leaf2" cx="10.8" cy="5.6" rx="2.6" ry="1.6" transform="rotate(35 10.8 5.6)"/><ellipse class="leaf" cx="8" cy="3.2" rx="1.6" ry="2.4"/><path d="M4.8 11.5h6.4l-.9 3.5H5.7z" fill="#ff922a"/></svg><a href="#">SIP licensing policy</a> · <a href="#">Source code</a></p>
+    <p>Society for Immune Polymorphism.</p>
+  </div>
+</footer>
+</body>
+</html>
